@@ -1,0 +1,17 @@
+# Ubah / tambahkan baris berikut di file .env project Laravel kamu (Laragon)
+
+APP_NAME=CargoTrace
+APP_LOCALE=id
+APP_FALLBACK_LOCALE=id
+APP_URL=http://cargotrace.test
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=cargotrace
+DB_USERNAME=root
+DB_PASSWORD=
+
+# Aturan keterlambatan (jam) - sesuaikan dengan skenario kelompok dari dosen
+DELAY_LOW_MAX=6
+DELAY_MEDIUM_MAX=24
