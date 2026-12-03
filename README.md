@@ -8,7 +8,7 @@ news, exchange rates and shipping-cost estimates.
 Course project: Web Programming 2 (UAS). Author: **Caca Nurul Dwi Julia**.
 The user interface is in Indonesian; code, API and documentation are in English.
 
-**Live demo:** _add your deployed URL here_  ·  **Repository:** https://github.com/cacandjulia/cargotrace-laravel
+**Live demo:** https://cargotrace-laravel.ethiodeploy.app  ·  **Repository:** https://github.com/cacandjulia/cargotrace-laravel
 
 ## Problem and solution
 Shipment information is scattered, customers do not know the latest status, delays are not visible in one place,
